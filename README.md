@@ -16,4 +16,6 @@ RemoteApps is a Mac app. One Mac shares the apps you choose. Another Mac on the 
 
 ## Updates
 
-RemoteApps checks this repository for a newer release once a day. Nothing is installed unless you ask for it.
+RemoteApps checks this repository for a newer release once a day and installs it by itself, then reopens. It waits while the Mac is sharing or connected to another Mac. You can switch this off in Settings.
+
+Version 0.1 cannot update itself: install 0.2 or later by hand once on each Mac.
