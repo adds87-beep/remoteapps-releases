@@ -1,0 +1,19 @@
+# RemoteApps
+
+RemoteApps is a Mac app. One Mac shares the apps you choose. Another Mac on the same network shows each shared app window as its own window, with mouse and keyboard working in it. You log in with the sharing Mac's own account.
+
+## Needs
+
+- macOS 15 or later on both Macs.
+- Both Macs on the same network.
+- Both Macs running the same version of RemoteApps.
+
+## Install
+
+1. Download the disk image (`RemoteApps-<version>.dmg`) from the latest release.
+2. Open it and drag RemoteApps to the Applications folder.
+3. Do this on both Macs.
+
+## Updates
+
+RemoteApps checks this repository for a newer release once a day. Nothing is installed unless you ask for it.
