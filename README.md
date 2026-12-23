@@ -5,7 +5,8 @@ RemoteApps is a Mac app. One Mac shares the apps you choose. Another Mac on the 
 ## Needs
 
 - macOS 15 or later on both Macs.
-- Both Macs on the same network.
+- Both Macs on the same network, or the other Mac reachable at an address you add.
+- Screen Sharing turned on at the sharing Mac (System Settings > General > Sharing), so RemoteApps can unlock its screen.
 - Both Macs running the same version of RemoteApps.
 
 ## Install
